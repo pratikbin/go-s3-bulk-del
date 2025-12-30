@@ -1,4 +1,4 @@
-module sh-del-all-jpeg
+module go-s3-bulk-del
 
 go 1.25.5
 

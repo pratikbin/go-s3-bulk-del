@@ -11,7 +11,7 @@ A high-performance Go utility to bulk delete all `.jpg` files from an S3-compati
 
 ## Prerequisites
 
-- Go 1.20 or higher
+- Go 1.25 or higher
 - Access to an S3-compatible object storage bucket
 
 ## Configuration
@@ -36,7 +36,7 @@ The application is configured entirely via environment variables:
    ```
 
 3. **Run the tool:**
-   
+
    You can run it directly with `go run`:
 
    ```bash
@@ -53,10 +53,10 @@ The application is configured entirely via environment variables:
    **Alternatively, build the binary:**
 
    ```bash
-   go build -o delete-jpgs main.go
-   
+   go build -o go-s3-bulk-del main.go
+
    # Run with env vars
-   S3_ACCESS_KEY="key" S3_SECRET_KEY="secret" ./delete-jpgs
+   S3_ACCESS_KEY="key" S3_SECRET_KEY="secret" ./go-s3-bulk-del
    ```
 
 ## ⚠️ Warning
